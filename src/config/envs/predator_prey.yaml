@@ -1,0 +1,10 @@
+env: "predator_prey"
+env_args:
+  episode_limit: 50
+  num_predators: 3
+  num_prey: 1
+  num_obstacles: 2
+obs_agent_id: false
+test_nepisode: 4
+test_interval: 5000
+t_max: 300000

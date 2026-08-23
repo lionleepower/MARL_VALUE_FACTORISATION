@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+results/sacred/
+results/tb_logs/
+results/models/
+*.egg-info/
+build/
+dist/
+
+# 2025 dissertation source (LaTeX, bib,原始图片) — 不进版本库
+value_function/

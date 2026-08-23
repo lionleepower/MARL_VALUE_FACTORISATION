@@ -1,0 +1,50 @@
+# Framework defaults. Algorithm and environment files override these values.
+runner: "parallel"
+mac: "basic_mac"
+env: "matrix_game"
+env_args: {}
+batch_size_run: 1
+test_nepisode: 4
+test_interval: 1000
+test_greedy: true
+log_interval: 500
+runner_log_interval: 500
+learner_log_interval: 500
+t_max: 10000
+use_cuda: false
+buffer_cpu_only: true
+
+use_tensorboard: false
+save_model: false
+save_model_interval: 5000
+checkpoint_path: ""
+evaluate: false
+load_step: 0
+save_replay: false
+local_results_path: "results"
+
+gamma: 0.99
+td_lambda: 0.95
+batch_size: 8
+buffer_size: 32
+lr: 0.0005
+critic_lr: 0.0005
+grad_norm_clip: 10
+
+agent: "rnn"
+rnn_hidden_dim: 64
+obs_agent_id: true
+obs_last_action: true
+agent_output_type: "pi_logits"
+action_selector: "multinomial"
+mask_before_softmax: true
+epsilon_start: 0.10
+epsilon_finish: 0.01
+epsilon_anneal_time: 50000
+
+ppo_epoch: 4
+clip_param: 0.2
+entropy_coef: 0.02
+target_update_interval: 200
+seed: 1
+name: "mappo"

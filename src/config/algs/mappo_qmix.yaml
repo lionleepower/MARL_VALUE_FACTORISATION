@@ -1,0 +1,6 @@
+name: "mappo_qmix"
+learner: "mappo_qmix_learner"
+critic_type: "qmix"
+mixing_embed_dim: 32
+hypernet_layers: 2
+hypernet_embed: 64

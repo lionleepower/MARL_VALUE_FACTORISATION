@@ -1,0 +1,5 @@
+env: "matrix_game_sparse"
+env_args:
+  episode_limit: 25
+test_nepisode: 4
+t_max: 10000

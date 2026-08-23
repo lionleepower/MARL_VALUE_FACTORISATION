@@ -1,0 +1,3 @@
+name: "mappo_vdn"
+learner: "mappo_vdn_learner"
+critic_type: "vdn_style"
